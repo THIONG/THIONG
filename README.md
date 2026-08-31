@@ -1,4 +1,4 @@
-<img width="1280" height="320" alt="GitHub-personal-banner" src="https://github.com/user-attachments/assets/daf98e50-6d82-4cd9-8705-e0a44f4502b9" />!<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="S. Rodríguez | Founder &amp; CEO @ Beyond Humane">
+<img width="1280" height="320" alt="GitHub-personal-banner" src="https://github.com/user-attachments/assets/9566d2f6-7982-4843-8386-3e2ccdaa663c" />!<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="S. Rodríguez | Founder &amp; CEO @ Beyond Humane">
 <defs>
 <clipPath id="frame"><rect width="1280" height="320" rx="24"/></clipPath>
 <clipPath id="isoClip"><polygon  points="512,1024 512,461.02 943.38,763.87 943.38,1024"/><polygon  points="80.62,646.21 80.62,1024 337.27,1024 337.25,461.02"/><polygon  points="424.73,0 80.62,246.87 80.62,464.09 424.63,217.38 943.38,580.81 943.38,363.36"/></clipPath>
@@ -27,7 +27,7 @@
 </filter>
 </defs>
 <g clip-path="url(#frame)">
-<rect width="1280" height="320" fill="#0d1117"/>
+<rect width="1280" height="320" fill="#000000"/>
 <rect x="620" y="0" width="660" height="320" fill="url(#dots)" opacity="0.13" mask="url(#gridMask)"/>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.9s" fill="freeze"/>
 <g transform="translate(64 40)"><g clip-path="url(#wmClip)"><g transform="scale(0.145349)" fill="#ffffff"><path d="M104.31,161.06c-10.3-5.9-21.99-8.86-35.04-8.86-12.16,0-23.14,2.83-32.92,8.47-9.71,5.6-17.42,13.55-23.14,23.85V95.08H0v196.2H12.69v-32.51c.14,.26,.27,.52,.41,.78,5.72,10.57,13.48,18.68,23.26,24.32,9.78,5.64,20.75,8.47,32.92,8.47,13.05,0,24.74-2.96,35.04-8.86,10.33-5.9,18.41-14.14,24.33-24.72,5.91-10.58,8.85-22.74,8.85-36.49s-2.93-26.13-8.85-36.61c-5.92-10.48-14-18.69-24.33-24.59Zm12.69,91.62c-4.84,8.81-11.5,15.65-19.96,20.49-8.44,4.85-17.96,7.28-28.55,7.28s-20.06-2.42-28.43-7.28c-8.37-4.84-14.98-11.68-19.82-20.49-4.84-8.81-7.28-18.95-7.28-30.41s2.43-21.81,7.28-30.53c4.84-8.73,11.45-15.52,19.82-20.36,8.37-4.85,17.87-7.28,28.43-7.28s20.11,2.42,28.55,7.28c8.47,4.84,15.12,11.63,19.96,20.36,4.87,8.72,7.28,18.9,7.28,30.53s-2.41,21.6-7.28,30.41Z"/>
