@@ -1,4 +1,4 @@
-<img width="1280" height="320" alt="GitHub-personal-banner" src="https://github.com/user-attachments/assets/97fc6154-f759-4178-9415-70bb95c4341d" />
+<img width="1280" height="320" alt="GitHub-personal-banner_1" src="https://github.com/user-attachments/assets/4a645158-85f4-4dce-8ed2-d133755b9f48" />
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="S. Rodríguez | Founder &amp; CEO @ Beyond Humane">
 <defs>
 <clipPath id="frame"><rect width="1280" height="320" rx="26"/></clipPath>
@@ -27,6 +27,7 @@
   <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
 </filter>
 </defs>
+<rect id="cornerFill" width="1280" height="320" fill="#0d1117"/>
 <g clip-path="url(#frame)">
 <rect width="1280" height="320" fill="#000000"/>
 <rect x="620" y="0" width="660" height="320" fill="url(#dots)" opacity="0.13" mask="url(#gridMask)"/>
@@ -73,6 +74,7 @@
 <rect x="1226" y="0" width="2.5" height="9" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;0.5;0" dur="4.4s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="y" values="252;92" dur="4.4s" begin="0.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.3 0 0.4 1"/></rect>
 <rect x="1238" y="0" width="2.5" height="9" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;0.5;0" dur="4.4s" begin="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="252;92" dur="4.4s" begin="2.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.3 0 0.4 1"/></rect>
 </g></g></svg>
+
 
 Actualmente trabajo como **Data Engineer** en inAtlas, diseñando soluciones completas que van desde la adquisición de datos externos (web scraping), hasta su transformación y posterior integración en pipelines de análisis geoespacial.
 
