@@ -1,6 +1,7 @@
-<img width="1280" height="320" alt="GitHub-personal-banner" src="https://github.com/user-attachments/assets/9566d2f6-7982-4843-8386-3e2ccdaa663c" />!<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="S. Rodríguez | Founder &amp; CEO @ Beyond Humane">
+<img width="1280" height="320" alt="GitHub-personal-banner" src="https://github.com/user-attachments/assets/97fc6154-f759-4178-9415-70bb95c4341d" />
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="S. Rodríguez | Founder &amp; CEO @ Beyond Humane">
 <defs>
-<clipPath id="frame"><rect width="1280" height="320" rx="24"/></clipPath>
+<clipPath id="frame"><rect width="1280" height="320" rx="26"/></clipPath>
 <clipPath id="isoClip"><polygon  points="512,1024 512,461.02 943.38,763.87 943.38,1024"/><polygon  points="80.62,646.21 80.62,1024 337.27,1024 337.25,461.02"/><polygon  points="424.73,0 80.62,246.87 80.62,464.09 424.63,217.38 943.38,580.81 943.38,363.36"/></clipPath>
 <clipPath id="isoReveal"><rect x="-60" y="1024" width="1150" height="1150">
   <animate attributeName="y" from="1024" to="-60" begin="0.5s" dur="0.9s" fill="freeze"
@@ -71,7 +72,7 @@
 <circle cx="692" cy="168" r="1.8" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;0.55;0" dur="4.3s" begin="5.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/></circle>
 <rect x="1226" y="0" width="2.5" height="9" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;0.5;0" dur="4.4s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="y" values="252;92" dur="4.4s" begin="0.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.3 0 0.4 1"/></rect>
 <rect x="1238" y="0" width="2.5" height="9" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;0.5;0" dur="4.4s" begin="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="252;92" dur="4.4s" begin="2.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.3 0 0.4 1"/></rect>
-</g></g></svg>[Uploading GitHub-personal-banner.svg…]()
+</g></g></svg>
 
 Actualmente trabajo como **Data Engineer** en inAtlas, diseñando soluciones completas que van desde la adquisición de datos externos (web scraping), hasta su transformación y posterior integración en pipelines de análisis geoespacial.
 
