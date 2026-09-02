@@ -27,7 +27,6 @@
   <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
 </filter>
 </defs>
-<style>.pagebg{fill:#0d1117}</style>
 <rect class="pagebg" width="1280" height="320"/>
 <g clip-path="url(#frame)">
 <rect width="1280" height="320" fill="#000000"/>
